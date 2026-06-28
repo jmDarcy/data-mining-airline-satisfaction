@@ -37,24 +37,6 @@ The project evaluates four models:
 
 Preprocessing is implemented with scikit-learn pipelines. Numerical features are imputed and scaled, while categorical features are one-hot encoded. Missing values occur in `Arrival Delay in Minutes`; imputation is fitted only on the training data and then applied to the test data to reduce data leakage.
 
-For logistic regression, the model estimates the log-odds of passenger satisfaction:
-
-$$
-\mathrm{logit}(p_i)
-=
-\log\left(\frac{p_i}{1-p_i}\right)
-=
-x_i^\top \beta .
-$$
-
-Equivalently, the predicted probability is:
-
-$$
-\Pr(Y_i = 1 \mid x_i)
-=
-\frac{1}{1+\exp(-x_i^\top \beta)} .
-$$
-
 The notebook also includes classification reports, confusion matrices, ROC and precision-recall curves, permutation importance, logistic-regression coefficient interpretation, overfitting checks, and error analysis for the best-performing model.
 
 ## Results
